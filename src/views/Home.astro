@@ -67,23 +67,7 @@ const posts = (await getPosts()).slice(0, 3);
     <div class="lede">
       <p class="lede__big">{serv.izenburua} <em>{serv.izenburua_etzana}</em></p>
       {serv.azalpena && <div class="lede__small" set:html={md(serv.azalpena)} />}
-    </div>
-    <div class="cols cols--3 cols--rule-t cols--rule-b" style="margin-top: 48px">
-      <div class="cols__grid">
-        {(serv.blokeak ?? []).map((b: any) => (
-          <div class="service-block">
-            <h3>{b.izena}</h3>
-            <ul>
-              {(b.zerbitzuak ?? []).map((z: any) => (
-                <li>
-                  <p class="name">{z.izena}</p>
-                  {z.azalpena && <p class="desc">{z.azalpena}</p>}
-                </li>
-              ))}
-            </ul>
-          </div>
-        ))}
-      </div>
+      <a class="link-more" href={url(lang, '/zerbitzuak')}>{s.allServices} →</a>
     </div>
   </section>
 
