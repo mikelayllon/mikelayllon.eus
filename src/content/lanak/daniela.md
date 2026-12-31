@@ -21,7 +21,7 @@ eu:
     - etiketa: Urtea
       balioa: "2021"
   fitxa:
-    - rola: Sorrera eta gidoia
+    - rola: Sorkuntza eta gidoia
       izena: Mikel Ayllon
     - rola: Zuzendaritza
       izena: Nora Alberdi

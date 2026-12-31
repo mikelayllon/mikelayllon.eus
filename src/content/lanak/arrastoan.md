@@ -21,7 +21,7 @@ eu:
     - etiketa: Urtea
       balioa: "2026"
   fitxa:
-    - rola: Sorrera
+    - rola: Sorkuntza
       izena: Mikel Ayllon / Piszifaktoria Ideien Laborategia
     - rola: Ekoizpena
       izena: Guau (EITB)

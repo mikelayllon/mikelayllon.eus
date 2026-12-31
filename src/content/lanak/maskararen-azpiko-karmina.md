@@ -21,7 +21,7 @@ eu:
     - etiketa: Urtea
       balioa: "2021"
   fitxa:
-    - rola: Sorrera
+    - rola: Sorkuntza
       izena: Piszifaktoria Ideien Laborategia
     - rola: Iraupena
       izena: 30 minutu
