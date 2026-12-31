@@ -272,6 +272,15 @@ a:hover { color: var(--accent); }
 .credits > div { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 24px; padding: 16px 0; border-bottom: 1px solid var(--rule); }
 .credits dt { font-family: var(--sans); font-size: 13px; font-weight: 600; color: var(--muted); }
 .credits dd { margin: 0; font-size: 19px; }
+.work-more > .label { border-top: 0 !important; padding: 0; margin: 0; }
+.work-more .body { border-top: 0 !important; padding-top: 0; }
+@media (max-width: 900px) { .work-more > .label { display: none; } }
+.work-more__link {
+  font-family: var(--serif); font-size: clamp(26px, 2.6vw, 36px); font-weight: 300; line-height: 1.2;
+  color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--accent); padding-bottom: 4px;
+  transition: color .2s;
+}
+.work-more__link:hover { color: var(--accent); }
 .next-work {
   display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px 32px;
   margin-top: 120px; padding: 32px 0 40px; border-top: 1px solid var(--ink); text-decoration: none;

@@ -45,10 +45,6 @@ const textHtml = md(loc.testua);
       </div>
     )}
 
-    {d.esteka && (
-      <p style="margin: 24px 0 0"><a class="link-more" href={d.esteka} target="_blank" rel="noopener">{s.projectLink} ↗</a></p>
-    )}
-
     {textHtml && (
       <div class="prose-row">
         <p class="label label--13">{s.project}</p>
@@ -75,6 +71,13 @@ const textHtml = md(loc.testua);
             <div><dt>{c.rola}</dt><dd>{c.izena}</dd></div>
           ))}
         </dl>
+      </div>
+    )}
+
+    {d.esteka && (
+      <div class="prose-row work-more">
+        <p class="label label--13"></p>
+        <div class="body"><a class="work-more__link" href={d.esteka} target="_blank" rel="noopener">{s.projectLink} <span aria-hidden="true">↗</span></a></div>
       </div>
     )}
 
