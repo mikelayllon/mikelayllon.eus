@@ -34,8 +34,8 @@ eu:
   datuak:
     - etiketa: Formatua
       balioa: Walkmana eta audioa
-    - etiketa: Hizkuntza
-      balioa: Euskara
+    - etiketa: Urtea
+      balioa: "2026"
 en:
   mota: Sound installation
   azpititulua: A small sound installation
@@ -62,6 +62,6 @@ en:
   datuak:
     - etiketa: Format
       balioa: Walkman and audio
-    - etiketa: Language
-      balioa: Basque
+    - etiketa: Year
+      balioa: "2026"
 ---

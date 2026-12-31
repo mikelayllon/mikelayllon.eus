@@ -110,6 +110,7 @@ content:
       - { name: irudia, label: Irudi nagusia, type: image }
       - { name: irudi_alt, label: "Irudiaren deskribapena (irisgarritasuna)", type: string }
       - { name: audioa, label: "Soinu-zatia (mp3)", type: file }
+      - { name: esteka, label: "Kanpoko esteka (webgunea, liburua...)", type: string }
       - name: argazkiak
         label: Argazki gehiago
         type: object

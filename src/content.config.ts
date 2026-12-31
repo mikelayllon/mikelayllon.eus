@@ -31,6 +31,7 @@ const lanak = defineCollection({
     irudia: str,
     irudi_alt: str,
     audioa: str,
+    esteka: str,
     argazkiak: list(z.object({ irudia: str, oina: str })),
     eu: workLang,
     en: workLang,

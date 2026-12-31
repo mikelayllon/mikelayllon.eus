@@ -45,6 +45,10 @@ const textHtml = md(loc.testua);
       </div>
     )}
 
+    {d.esteka && (
+      <p style="margin: 24px 0 0"><a class="link-more" href={d.esteka} target="_blank" rel="noopener">{s.projectLink} ↗</a></p>
+    )}
+
     {textHtml && (
       <div class="prose-row">
         <p class="label label--13">{s.project}</p>
