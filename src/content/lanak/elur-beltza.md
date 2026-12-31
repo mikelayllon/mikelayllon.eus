@@ -8,13 +8,13 @@ audioa: ""
 esteka: ""
 argazkiak: []
 eu:
-  mota: Ipuina
-  azpititulua: Ignacio Aldecoa Saria, 2022
-  laburpena: 2022ko Ignacio Aldecoa ipuin-saria irabazi zuen lana, euskarazko modalitatean.
+  mota: Kontakizun laburra
+  azpititulua: 43. Ignacio Aldecoa Saria, 2022
+  laburpena: Helsinki elurtuan girotutako kontakizuna, ihes egiteko eta mundutik desagertzeko desio ezkutuaz.
   testua: |-
-    *Elur beltza* ipuinak 2022ko Ignacio Aldecoa Saria irabazi zuen, euskarazko modalitatean. Arabako Foru Aldundiak argitaratu zuen 2023an.
+    *Elur beltza* Helsinki elurtuan girotutako kontakizun laburra da, eta denok noizbait izan dugun desio ezkutu baten inguruan hitz egiten du: ihes egitekoa eta mundutik desagertzekoa.
 
-    Gasteizko Ignacio Aldecoa Kultura Etxean aurkeztu zen, 2023ko apirilaren 17an, Josune Vélez de Mendizabalekin solasean.
+    Euskarazko 43. ipuin lehiaketan Ignacio Aldecoa Saria jaso zuen 2022an, eta Arabako Foru Aldundiak argitaratu zuen 2023an. Gasteizko Ignacio Aldecoa Kultura Etxean aurkeztu zen, 2023ko apirilaren 17an, Josune Vélez de Mendizabalekin solasean.
   datuak:
     - etiketa: Formatua
       balioa: Liburua
@@ -24,15 +24,15 @@ eu:
     - rola: Argitaletxea
       izena: Arabako Foru Aldundia
     - rola: Saria
-      izena: Ignacio Aldecoa Saria (2022)
+      izena: 43. Ignacio Aldecoa Saria (2022)
 en:
   mota: Short story
-  azpititulua: Ignacio Aldecoa Prize, 2022
-  laburpena: Winner of the 2022 Ignacio Aldecoa short-story prize, Basque-language category.
+  azpititulua: 43rd Ignacio Aldecoa Prize, 2022
+  laburpena: A story set in snowbound Helsinki, about the hidden wish to run away and vanish from the world.
   testua: |-
-    *Elur beltza* ("Black Snow") won the 2022 Ignacio Aldecoa Prize for short stories in the Basque-language category. It was published by the Provincial Council of Araba in 2023.
+    *Elur beltza* ("Black Snow") is a short story set in snowbound Helsinki. It speaks of a hidden wish we have all felt at some point: the wish to run away and disappear from the world.
 
-    It was presented at the Ignacio Aldecoa House of Culture in Vitoria-Gasteiz on 17 April 2023, in conversation with Josune Vélez de Mendizabal.
+    It won the Ignacio Aldecoa Prize at the 43rd Basque-language short-story competition in 2022, and was published by the Provincial Council of Araba in 2023. It was presented at the Ignacio Aldecoa House of Culture in Vitoria-Gasteiz on 17 April 2023, in conversation with Josune Vélez de Mendizabal.
   datuak:
     - etiketa: Format
       balioa: Book
@@ -42,5 +42,5 @@ en:
     - rola: Publisher
       izena: Provincial Council of Araba
     - rola: Award
-      izena: Ignacio Aldecoa Prize (2022)
+      izena: 43rd Ignacio Aldecoa Prize (2022)
 ---
