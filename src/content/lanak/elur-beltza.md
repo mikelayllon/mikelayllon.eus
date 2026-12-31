@@ -2,8 +2,8 @@
 izenburua: Elur beltza
 ordena: 5
 ezkutatu: false
-irudia: ""
-irudi_alt: ""
+irudia: /irudiak/elur-beltza.jpg
+irudi_alt: Elur beltza liburuaren azala
 audioa: ""
 esteka: ""
 argazkiak: []
