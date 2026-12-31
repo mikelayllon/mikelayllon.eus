@@ -2,11 +2,12 @@
 izenburua: Hitzaurrea
 ordena: 3
 ezkutatu: false
-irudia: ""
-irudi_alt: ""
+irudia: /irudiak/hitzaurrea.jpg
+irudi_alt: Hitzaurrea
 audioa: ""
 esteka: https://hitzaurrea.eus
-argazkiak: []
+argazkiak:
+  - irudia: /irudiak/hitzaurrea-taldea.jpg
 eu:
   mota: Soinu-esperientzia
   azpititulua: Etorkizuna entzuteko ibilaldi bat
