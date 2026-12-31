@@ -2,11 +2,12 @@
 izenburua: Daniel|a|
 ordena: 6
 ezkutatu: false
-irudia: ""
-irudi_alt: ""
+irudia: /irudiak/daniela.jpg
+irudi_alt: Daniel|a| websailaren kartela
 audioa: ""
 esteka: ""
-argazkiak: []
+argazkiak:
+  - irudia: /irudiak/daniela-2.jpg
 eu:
   mota: Websaila
   azpititulua: Proiektu transmedia EITBrentzat
