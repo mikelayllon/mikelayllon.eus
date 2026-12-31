@@ -2,11 +2,12 @@
 izenburua: Zoriontsuak izatea aukeratu genuen
 ordena: 8
 ezkutatu: false
-irudia: ""
-irudi_alt: ""
+irudia: /irudiak/zoriontsuak-izatea-aukeratu-genuen.jpg
+irudi_alt: Zoriontsuak izatea aukeratu genuen liburuaren azala
 audioa: ""
 esteka: ""
-argazkiak: []
+argazkiak:
+  - irudia: /irudiak/zoriontsuak-izatea-aukeratu-genuen-azala.jpg
 eu:
   mota: Ipuin-liburua
   azpititulua: Donostia Hiriko Kutxa Literatura Saria, 2020
