@@ -2,11 +2,12 @@
 izenburua: Maskararen azpiko karmina
 ordena: 7
 ezkutatu: false
-irudia: ""
-irudi_alt: ""
+irudia: /irudiak/maskararen-azpiko-karmina.jpg
+irudi_alt: Maskararen azpiko karmina
 audioa: ""
 esteka: https://piszifaktoria.eus/ikuskizunak/maskararen-azpiko-karmina/
-argazkiak: []
+argazkiak:
+  - irudia: /irudiak/maskararen-azpiko-karmina-2.jpg
 eu:
   mota: Audiogida
   azpititulua: Pandemia sasoietarako audiogida bat
