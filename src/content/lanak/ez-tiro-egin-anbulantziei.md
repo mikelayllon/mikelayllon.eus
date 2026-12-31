@@ -5,7 +5,7 @@ ezkutatu: false
 irudia: /irudiak/ez-tiro-egin-anbulantziei.jpg
 irudi_alt: Ez tiro egin anbulantziei liburuaren azala
 audioa: ""
-esteka: ""
+esteka: https://elkarargitaletxea.eus/liburuak/ez-tiro-egin-anbulantziei-xvi-igartza-saria/
 argazkiak:
   - irudia: /irudiak/ez-tiro-egin-anbulantziei-azala.jpg
 eu:
