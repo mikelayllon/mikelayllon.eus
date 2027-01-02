@@ -2,7 +2,10 @@
 izenburua: Zergatik ez hasi berriro?
 data: 2027-01-02
 sarrera: ""
-etiketak: []
+etiketak:
+  - Blogak
+  - Mark Fisher
+  - Etorkizunak
 irudia: ""
 irudi_oina: ""
 zirriborroa: false
@@ -24,11 +27,7 @@ Kapitalismoak negozioa egiteko bidea aurkitu zuen arte. Eta halaxe etorriko zen 
 
 “Haserretik eta tristeziatik poz kolektibora”. K-punk blogaren 2015eko [*No more miserable Monday mornings*](https://k-punk.org/no-more-miserable-monday-mornings/) azken sarrerako hitzak dira. Bi urte geroago, 2017an, bere buruaz beste egin zuen Fisherrek. Beste mamu bat bihurtu zen.
 
-Hamaika aldiz errepikatu dugun leloa da izan zirelako izango garela.
-
-> Baina, beharbada, errazagoa da guztia: izango garelako izango gara.
-
-Bidea aurkitu besterik ez da egin behar. Kapitalismoak egiten duen bezala. Iraganeko mamuekin edo mamurik gabe.
+Hamaika aldiz errepikatu dugun leloa da izan zirelako izango garela. Baina, beharbada, errazagoa da guztia: izango garelako izango gara. Bidea aurkitu besterik ez da egin behar. Kapitalismoak egiten duen bezala. Iraganeko mamuekin edo mamurik gabe.
 
 Ia dena galdu dugun honetan, zergatik ez hasi berriro? Hona hemen nire ale minuskuloa. Nire periferia. Gero eta ulergaitzagoa den erdigunera sekula iritsiko ez dena. Hona hemen etorkizun eklektiko bat. Bat baino ez.
 

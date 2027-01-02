@@ -47,7 +47,7 @@ const posts = (await getPosts()).slice(0, 3);
             <a class="post-card" href={url('eu', `/koadernoa/${p.id}`)} lang="eu">
               <div class="post-card__meta">
                 <span class="label muted">{formatDate(p.data.data)}</span>
-                {p.data.etiketak[0] && <span class="label accent">{p.data.etiketak[0]}</span>}
+                {p.data.etiketak[0] && <span class="label accent">#{p.data.etiketak[0]}</span>}
               </div>
               <h3>{p.data.izenburua}</h3>
               <p>{p.data.sarrera || excerpt(p.body)}</p>

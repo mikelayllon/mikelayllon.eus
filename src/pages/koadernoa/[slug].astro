@@ -29,7 +29,7 @@ const others = posts.filter((p) => p.id !== id).slice(0, 2);
     <div class="byline">
       <span class="who">Mikel Ayllon</span>
       {d.etiketak.length > 0 && (
-        <div class="tags">{d.etiketak.map((tag) => <span class="tag">{tag}</span>)}</div>
+        <div class="tags">{d.etiketak.map((tag) => <span class="tag">#{tag}</span>)}</div>
       )}
     </div>
     {d.irudia && (
