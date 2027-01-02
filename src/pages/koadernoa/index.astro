@@ -17,7 +17,9 @@ const posts = await getPosts();
             <a href={url('eu', `/koadernoa/${p.id}`)}>
               <div>
                 <p class="label muted">{formatDate(p.data.data)}</p>
-                {p.data.etiketak[0] && <p class="label accent" style="margin-top: 6px">#{p.data.etiketak[0]}</p>}
+                {p.data.etiketak.length > 0 && (
+                  <div class="post-tags post-tags--stack">{p.data.etiketak.map((tag) => <span class="label accent">#{tag}</span>)}</div>
+                )}
               </div>
               <div>
                 <h2>{p.data.izenburua}</h2>

@@ -321,3 +321,9 @@ a:hover { color: var(--accent); }
 .about__body { flex: 2 1 560px; min-width: 0; max-width: 760px; }
 
 .empty { padding: 40px 0; font-size: 20px; color: var(--muted); }
+
+/* Koadernoa: hashtag list */
+.post-tags { display: flex; flex-wrap: wrap; gap: 4px 12px; margin-top: 8px; }
+.post-tags .label { font-size: 11px; letter-spacing: 0.06em; }
+.post-tags--stack { flex-direction: column; gap: 4px; }
+@media (max-width: 760px) { .post-tags--stack { flex-direction: row; gap: 4px 12px; } }
