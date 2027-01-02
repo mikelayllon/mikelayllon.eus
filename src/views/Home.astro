@@ -45,6 +45,7 @@ const posts = (await getPosts()).slice(0, 3);
         <div class="cols__grid">
           {posts.map((p) => (
             <a class="post-card" href={url('eu', `/koadernoa/${p.id}`)} lang="eu">
+              {p.data.irudia && <img class="post-card__img" src={href(p.data.irudia)} alt="" loading="lazy" />}
               <div class="post-card__meta">
                 <span class="label muted">{formatDate(p.data.data)}</span>
               </div>

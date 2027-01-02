@@ -303,7 +303,7 @@ a:hover { color: var(--accent); }
   margin: 6px 14px 0 0; color: var(--accent);
 }
 .article .cover { margin: 48px 0 0; }
-.article .cover img { width: 100%; height: auto; }
+.article .cover img { width: 100%; height: auto; max-height: 440px; object-fit: cover; }
 .article .cover figcaption { margin-top: 12px; font-family: var(--sans); font-size: 13px; color: var(--muted); }
 
 /* ---------- Post list ---------- */
@@ -327,3 +327,14 @@ a:hover { color: var(--accent); }
 .post-tags .label { font-size: 11px; letter-spacing: 0.06em; }
 .post-tags--stack { flex-direction: column; gap: 4px; }
 @media (max-width: 760px) { .post-tags--stack { flex-direction: row; gap: 4px 12px; } }
+
+/* Koadernoa: comments (EchoThread) */
+.comments { margin-top: 72px; padding-top: 20px; border-top: 1px solid var(--ink); }
+.comments > h2 { margin: 0 0 24px; }
+
+/* Koadernoa: post images */
+.post-card__img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; display: block; }
+.post-list a.has-img { grid-template-columns: minmax(120px, 180px) 1fr 220px; }
+.post-list__img { width: 220px; aspect-ratio: 3 / 2; object-fit: cover; display: block; }
+@media (max-width: 900px) { .post-list a.has-img { grid-template-columns: minmax(120px, 180px) 1fr; } .post-list__img { grid-column: 2; width: 100%; max-width: 360px; } }
+@media (max-width: 640px) { .post-list a.has-img { grid-template-columns: 1fr; } .post-list__img { grid-column: auto; } }

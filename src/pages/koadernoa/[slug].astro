@@ -41,6 +41,20 @@ const others = posts.filter((p) => p.id !== id).slice(0, 2);
     <div class="prose">
       <Content />
     </div>
+
+    <section class="comments" aria-labelledby="erantzunak">
+      <h2 id="erantzunak" class="label">Erantzunak</h2>
+      <div
+        id="echothread"
+        data-shortname="mikelayllon-eus"
+        data-api-key="_BLAmOrC4HbsK1Mh7lF3QSge6YhvKPJRnrEQIkSrIiI"
+        data-identifier={`koadernoa/${id}`}
+        data-page-url={`https://mikelayllon.eus/koadernoa/${id}`}
+        data-theme="light"
+        data-accent-color="#c94c1c"
+      ></div>
+      <script is:inline src="https://cdn.echothread.io/widget.js" async></script>
+    </section>
   </article>
 
   {others.length > 0 && (

@@ -6,7 +6,7 @@ etiketak:
   - Blogak
   - Mark Fisher
   - Etorkizunak
-irudia: ""
+irudia: /irudiak/zergatik-ez-hasi-berriro.jpg
 irudi_oina: ""
 zirriborroa: false
 ---

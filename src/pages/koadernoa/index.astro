@@ -1,7 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import SectionHead from '../../components/SectionHead.astro';
-import { t, formatDate, url } from '../../i18n';
+import { t, formatDate, url, href } from '../../i18n';
 import { getPosts, excerpt } from '../../lib/content';
 
 const s = t('eu');
@@ -14,7 +14,7 @@ const posts = await getPosts();
       <ul class="post-list">
         {posts.map((p) => (
           <li>
-            <a href={url('eu', `/koadernoa/${p.id}`)}>
+            <a href={url('eu', `/koadernoa/${p.id}`)} class={p.data.irudia ? 'has-img' : undefined}>
               <div>
                 <p class="label muted">{formatDate(p.data.data)}</p>
                 {p.data.etiketak.length > 0 && (
@@ -25,6 +25,7 @@ const posts = await getPosts();
                 <h2>{p.data.izenburua}</h2>
                 <p>{p.data.sarrera || excerpt(p.body)}</p>
               </div>
+              {p.data.irudia && <img class="post-list__img" src={href(p.data.irudia)} alt="" loading="lazy" />}
             </a>
           </li>
         ))}
