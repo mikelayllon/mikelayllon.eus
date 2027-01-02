@@ -31,4 +31,4 @@ Hamaika aldiz errepikatu dugun leloa da izan zirelako izango garela. Baina, beha
 
 Ia dena galdu dugun honetan, zergatik ez hasi berriro? Hona hemen nire ale minuskuloa. Nire periferia. Gero eta ulergaitzagoa den erdigunera sekula iritsiko ez dena. Hona hemen etorkizun eklektiko bat. Bat baino ez.
 
-Hona hemen nire Koadernoa.
+Hona hemen nire [Koadernoa](/koadernoa).
