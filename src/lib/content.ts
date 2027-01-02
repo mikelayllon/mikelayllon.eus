@@ -48,7 +48,8 @@ export function readingMinutes(text: string | undefined): number {
 export function excerpt(text: string | undefined, max = 180): string {
   const plain = (text ?? '')
     .replace(/<[^>]+>/g, ' ')
-    .replace(/[#>*_`\[\]()!-]/g, ' ')
+    .replace(/!?\[([^\]]*)\]\([^)]*\)/g, '$1')
+    .replace(/[#>*_`\[\]]/g, ' ')
     .replace(/\s+/g, ' ')
     .trim();
   return plain.length > max ? plain.slice(0, max).replace(/\s+\S*$/, '') + '…' : plain;
